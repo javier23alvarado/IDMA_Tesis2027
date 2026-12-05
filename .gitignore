@@ -1,0 +1,9 @@
+# Archivos temporales de Microsoft Office / Word
+~$*
+*.tmp
+~WRL*.tmp
+
+# Archivos del sistema operativo
+Thumbs.db
+desktop.ini
+.DS_Store

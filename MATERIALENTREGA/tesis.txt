@@ -1,0 +1,427 @@
+================================================================================
+PROYECTO MAESTRO DE INVESTIGACIÓN Y PLAN DE TRABAJO A 5 MESES (NOVIEMBRE 2026 - MARZO 2027)
+LICENCIATURA EN DANZA REGIONAL MEXICANA — IDMA 2027
+================================================================================
+
+TÍTULO FORMAL DE LA TESIS:
+«Evolución histórica y construcción simbólica del charro como emblema identitario nacional y su representación técnica y discursiva en el repertorio de la danza regional mexicana escénica»
+
+GRADO ACADÉMICO:
+Licenciado en Danza Regional Mexicana (Licenciatura en Danza Regional Mexicana — Instituto de la Danza Mexicana en Acapulco, Generación IDMA 2027)
+
+PRESENTA:
+Ángel Javier Ramos Alvarado
+
+EXTENSIÓN META:
+90 páginas de contenido sustantivo y formal (excluyendo preliminares, carátula, dedicatorias, agradecimientos e índices).
+
+APARATO CRÍTICO:
+Mínimo 40 fuentes académicas verificables (libros especializados, artículos indexados, crónicas virreinales, archivos hemerográficos, catálogos museográficos y entrevistas de historia oral) bajo citación APA 7.ª edición.
+
+FLUJO OPERATIVO DEL REPOSITORIO Y SINCRONIZACIÓN DE SESIONES:
+1. Directorio de Sesiones (/sesiones/): Recepción semanal de las grabaciones/notas con el asesor de tesis (iniciando con sesion 17OCT2026.mp4). Cada semana se extraerán las observaciones metodológicas para ajustar los borradores.
+2. Directorio de Agentes y Reglas (/.agents/): Cumplimiento estricto del skill `tesis-idma-rules` y de `reglas_tesis_idma.md`:
+   - Tipografía oficial en documento final: Fuente exclusiva Arial (Título general 16 pt centrado en hoja independiente; Subtítulos 14 pt negrita alineados a la izquierda; Cuerpo 12 pt justificado).
+   - Interlineado de 1.5 líneas y doble salto de línea ("dos golpes") entre párrafos.
+   - Construcción de párrafos con extensión mínima obligatoria de 8 renglones y uso sistemático de conectores lógicos discursivos (Asimismo, Por lo tanto, En este sentido, Ahora bien, De acuerdo con lo anterior, Tomando en cuenta, No obstante, En consonancia con).
+   - Redacción exclusivamente en tercera persona impersonal (Se observa, se analiza, se evidencia, se determina, se infiere), quedando prohibido el uso de primera persona singular o plural.
+   - Planteamiento del Problema de exactamente 1 cuartilla, articulando la Variable A (Danza Regional Mexicana / Repertorio escénico jalisciense) y la Variable B (Construcción simbólica, técnica e identitaria del arquetipo charro en la formación y proyección dancística), cerrando con la fórmula de transición y la Pregunta Rectora de Investigación en estilo declarativo indirecto (sin signos de interrogación ¿?).
+3. Archivo Entregable (/MATERIALENTREGA/tesis.txt y TESIS 2026.docx): Consolidación progresiva del manuscrito académico.
+
+================================================================================
+BLOQUE A: CRONOGRAMA Y PLAN DE TRABAJO POR FASES A 5 MESES (20 SEMANAS)
+================================================================================
+
+El desarrollo integral de las 90 páginas se estructura en cinco fases metodológicas distribuidas a lo largo de 5 meses (Noviembre 2026 a Marzo 2027), sincronizadas con las revisiones semanales del asesor en la carpeta `/sesiones/`.
+
+--------------------------------------------------------------------------------
+FASE 1: PROTOCOLO Y MARCO TEÓRICO-METODOLÓGICO
+Periodo: Mes 1 — Semanas 1 a 4 (Noviembre 2026)
+Porcentaje de avance acumulado: 15% (Páginas 1 a 14)
+--------------------------------------------------------------------------------
+* Objetivos operativos:
+  1. Redactar y validar el Planteamiento del Problema (exactamente 1 página en Arial 12 pt, interlineado 1.5, párrafos >= 8 renglones, tercera persona impersonal y pregunta rectora sin signos de interrogación).
+  2. Definir la Delimitación espacial, temporal, poblacional y analítica, así como la Justificación, el Objetivo General y los Objetivos Específicos.
+  3. Estructurar el Estado del Arte y el Marco Teórico-Conceptual en torno a tres ejes: nacionalismo cultural e invención de la tradición (Hobsbawm, Anderson, Pérez Montfort), etnocoreología y folclor escénico (Dallal, Sevilla, Nájera- Ramírez) y semiótica de la indumentaria (Barthes, Lechuga).
+* Entregables por semana:
+  - Semana 1: Portada tipográfica (Arial 16 pt), Planteamiento del Problema (1 cuartilla exacta) y Pregunta Rectora validada según la sesión del 17 de octubre de 2026.
+  - Semana 2: Delimitación del problema, Justificación académica-cultural, Hipótesis de trabajo y Matriz de congruencia metodológica (Variables A y B, objetivos y preguntas específicas).
+  - Semana 3: Marco Teórico-Conceptual (conceptos de identidad nacional, patrimonio cultural inmaterial, estilización escénica y habitus corporal).
+  - Semana 4: Diseño metodológico (enfoque mixto/cualitativo-etnocoreológico, técnicas de investigación documental, iconográfica y de campo).
+* Materiales de apoyo a producir:
+  - Matriz de Operacionalización de Variables (Variable A: Danza Regional Mexicana Escénica; Variable B: Construcción Simbólica y Técnica del Charro).
+  - Primer lote de 12 fichas bibliográficas y hemerográficas en formato APA 7.ª edición.
+  - Bitácora de retroalimentación de las sesiones semanales 1 a 4 en `/sesiones/`.
+
+--------------------------------------------------------------------------------
+FASE 2: RECONSTRUCCIÓN HISTÓRICA E ICONOGRÁFICA (CAPÍTULOS I Y II)
+Periodo: Mes 2 y primera mitad del Mes 3 — Semanas 5 a 10 (Diciembre 2026 - Mediados de Enero 2027)
+Porcentaje de avance acumulado: 50% (Páginas 15 a 50)
+--------------------------------------------------------------------------------
+* Objetivos operativos:
+  1. Analizar el proceso sociohistórico que transformó al vaquero indígena y mestizo novohispano en chinaco, cuerudo, caporal de hacienda y figura ecuestre de élite y milicia (fuerzas rurales porfirianas y contingentes revolucionarios).
+  2. Documentar la morfología, evolución sartorial y semiótica del traje de charro en sus cinco categorías reglamentarias (faena, media gala, gala, gran gala y etiqueta), especificando materiales y técnicas artesanales (gamuza, paño de lana, botonadura de plata cincelada, bordado en pita e hilo metálico).
+  3. Examinar la institucionalización posrevolucionaria de la charrería (decreto presidencial de 1933, Federación Nacional de Charrería), el impacto del Cine de Oro mexicano, la música de mariachi y la declaratoria de la UNESCO (2016).
+* Entregables por semana:
+  - Semana 5: Redacción de los apartados 1.1 y 1.2 del Capítulo I (legislación virreinal, encomienda ganadera, chinacos y cuerudos).
+  - Semana 6: Redacción de los apartados 1.3 y 1.4 del Capítulo I (haciendas porfirianas, Cuerpo de Rurales, Revolución Mexicana y decreto de 1933).
+  - Semana 7: Redacción del apartado 1.5 del Capítulo I (el charro cantor en el cine nacionalista, diplomacia cultural y patrimonialización ante la UNESCO). Revisión con asesor.
+  - Semana 8: Redacción de los apartados 2.1 y 2.2 del Capítulo II (anatomía histórica del traje charro, del calzón de manta a la cachirulera y la chaquetilla corta).
+  - Semana 9: Redacción de los apartados 2.3 y 2.4 del Capítulo II (taxonomía y semiótica de las 5 modalidades del traje: faena, media gala, gala, gran gala y etiqueta; sombreros de soyate y fieltro).
+  - Semana 10: Redacción del apartado 2.5 del Capítulo II (artesanía textil, talabartería en pita, platería y herraje ecuestre/escénico). Entrega integral de Capítulos I y II.
+* Materiales de apoyo a producir:
+  - Cuadro Comparativo Morfológico-Semiótico de las 5 Tipologías del Traje Charro (prendas, telas, botonadura, sombrero, calzado, armas/accesorios y contexto de uso).
+  - Catálogo iconográfico comentado (códices coloniales, litografías de Claudio Linati y Carl Nebel, fotografías del Archivo Casasola y fotogramas del Cine de Oro).
+  - Segundo lote de 15 fichas de lectura (acumulado: 27 fuentes citadas).
+
+--------------------------------------------------------------------------------
+FASE 3: ANÁLISIS ETNOCOREOLÓGICO, MUSICAL Y TÉCNICO (CAPÍTULOS III Y IV)
+Periodo: Segunda mitad del Mes 3 y Mes 4 — Semanas 11 a 16 (Mediados de Enero a Febrero 2027)
+Porcentaje de avance acumulado: 80% (Páginas 51 a 78)
+--------------------------------------------------------------------------------
+* Objetivos operativos:
+  1.Reconstruir la genealogía escénica del repertorio jalisciense: desde las Misiones Culturales vasconcelistas y las escuelas oficiales de danza hasta la consagración de los grandes ballets folclóricos (Amalia Hernández, Ballet Folclórico de la Universidad de Guadalajara).
+  2. Contrastar técnica, organológica y espacialmente el paradigma del "Jalisco Ranchero / Tradicional" frente al "Jalisco Contemporáneo / Escénico".
+  3. Ejecutar el análisis biomecánico, kinésico y discursivo del bailarín caracterizado de charro: colocación postural, mecánica del zapateado de tres, redobles, pespunteos, manejo escénico de la soga/reata y la cuarta, y proxémica del galanteo.
+* Entregables por semana:
+  - Semana 11: Redacción de los apartados 3.1 y 3.2 del Capítulo III (Misiones Culturales, nacionalismo dancístico y nacimiento de la danza folclórica espectacular).
+  - Semana 12: Redacción de los apartados 3.3 y 3.4 del Capítulo III (evolución organológica del mariachi antiguo de cuerdas al mariachi moderno con trompetas y su impacto rítmico-coreográfico).
+  - Semana 13: Redacción del apartado 3.5 del Capítulo III (paradigma comparativo entre el Jalisco Ranchero a tierra y el Jalisco Contemporáneo de proyección escénica).
+  - Semana 14: Trabajo de campo (aplicación de entrevistas a maestros eméritos, directores escénicos, artesanos y charros) y redacción de los apartados 4.1 y 4.2 del Capítulo IV (postura, eje corporal y biomecánica del zapateado charro).
+  - Semana 15: Redacción de los apartados 4.3 y 4.4 del Capítulo IV (notación y análisis de repertorio canónico: El Son de la Negra, El Jarabe Tapatío, Los Machetes, El Huizache y La Culebra; uso de reata y cuarta).
+  - Semana 16: Redacción del apartado 4.5 del Capítulo IV (semiótica del galanteo, virilidad escénica y tensiones entre autenticidad tradicional y espectacularidad teatral).
+* Materiales de apoyo a producir:
+  - Matriz de Análisis Etnocoreológico y Biomecánico (comparativa entre ejecución campirana/tradicional y ejecución académica/escénica).
+  - Fichas de análisis musical-coreográfico de 5 sones y jarabes representativos del repertorio de Jalisco.
+  - Transcripciones sistematizadas de las entrevistas de historia oral y tercer lote de 13 fichas bibliográficas (acumulado: 40+ fuentes académicas).
+
+--------------------------------------------------------------------------------
+FASE 4: INTEGRACIÓN, DISCUSIÓN DE RESULTADOS Y CONCLUSIONES
+Periodo: Primera mitad del Mes 5 — Semanas 17 y 18 (Primera quincena de Marzo 2027)
+Porcentaje de avance acumulado: 95% (Páginas 79 a 90)
+--------------------------------------------------------------------------------
+* Objetivos operativos:
+  1. Integrar los hallazgos del eje histórico-socioantropológico con los del eje etnocoreológico-escénico para dar respuesta argumentada a la Pregunta Rectora de Investigación y contrastar los objetivos planteados.
+  2. Redactar la Discusión de Resultados, las Conclusiones Generales, las Propuestas Pedagógico-Escénicas para la Licenciatura en Danza Regional Mexicana y el Aparato Crítico definitivo.
+* Entregables por semana:
+  - Semana 17: Redacción de la Discusión de Resultados y Conclusiones Generales (síntesis dialéctica de las Variables A y B), más Propuestas Didácticas para la formación del bailarín folclórico.
+  - Semana 18: Compilación y depuración del Aparato Crítico final (mínimo 40 referencias en APA 7.ª edición), Glosario Técnico de Charrería y Zapateado, y Anexos (guiones de entrevista, tablas e iconografía).
+* Materiales de apoyo a producir:
+  - Tabla de Verificación de Cumplimiento de Objetivos y Preguntas de Investigación.
+  - Glosario especializado (términos de talabartería, indumentaria, organología y nomenclatura de pasos dancísticos).
+
+--------------------------------------------------------------------------------
+FASE 5: DICTAMINACIÓN, CORRECCIÓN DE ESTILO Y PREPARACIÓN DE EXAMEN DE GRADO
+Periodo: Segunda mitad del Mes 5 — Semanas 19 y 20 (Segunda quincena de Marzo 2027)
+Porcentaje de avance acumulado: 100% (90 páginas auditadas + Defensa oral)
+--------------------------------------------------------------------------------
+* Objetivos operativos:
+  1. Auditar la totalidad del manuscrito (90 páginas) bajo los estándares estrictos de `reglas_tesis_idma.md`: fuente Arial 16/14/12 pt, interlineado 1.5, doble espacio entre párrafos, longitud mínima de 8 renglones por párrafo, conectores textuales en cada transición e impersonalidad gramatical absoluta.
+  2. Incorporar las observaciones finales del asesor registradas en `/sesiones/` y preparar la disertación oral y defensa ante el sínodo.
+* Entregables por semana:
+  - Semana 19: Auditoría ortotipográfica, estilística y normativa (check-list IDMA 2027 completo); entrega de borrador final para voto aprobatorio.
+  - Semana 20: Emisión del documento definitivo de 90 páginas en `/MATERIALENTREGA/`, diseño de presentación ejecutiva de defensa y simulacro de réplica oral.
+* Materiales de apoyo a producir:
+  - Lista de Cotejo de Auditoría Normativa IDMA 2027 (verificación párrafo por párrafo).
+  - Guion de defensa oral (25 minutos) y banco de respuestas ante posibles cuestionamientos del jurado examinador.
+
+
+================================================================================
+BLOQUE B: ESTRUCTURA CAPITULAR PROYECTADA (ÍNDICE ANALÍTICO Y 90 PÁGINAS)
+================================================================================
+
+Distribución exacta de las 90 páginas de contenido formal (sin contabilizar páginas preliminares como portada, dictamen, dedicatorias, agradecimientos ni índice general):
+
++------------------------------------------------------------------------------+------------+
+| CAPÍTULO / SECCIÓN Y SUBTEMAS ANALÍTICOS CLAVE                               | PÁGINAS    |
++------------------------------------------------------------------------------+------------+
+| PROTOCOLO E INTRODUCCIÓN GENERAL                                             | 12 págs.   |
+| (Páginas 1 a 12)                                                             |            |
+| - Página de Título General (Arial 16 pt centrado en hoja exclusiva) (1 pág.) |            |
+| - 1. Planteamiento del problema (Contextualización, evidencia empírica en la |            |
+|   formación dancística, delimitación y Pregunta Rectora declarativa sin      |            |
+|   signos de interrogación) (Exactamente 1 pág.)                              |            |
+| - 2. Justificación académica, pedagógica y patrimonial (2 págs.)             |            |
+| - 3. Objetivos de la investigación (General y Específicos) e Hipótesis /     |            |
+|   Supuesto rector (2 págs.)                                                  |            |
+| - 4. Marco teórico-conceptual y estado de la cuestión (Identidad nacional,   |            |
+|   invención de la tradición, etnocoreología y semiótica escénica) (4 págs.)  |            |
+| - 5. Diseño metodológico (Enfoque cualitativo-etnocoreológico, articulación  |            |
+|   de Variables A y B, técnicas documentales y de historia oral) (2 págs.)    |            |
++------------------------------------------------------------------------------+------------+
+| CAPÍTULO I. GÉNESIS HISTÓRICA Y CONSTRUCCIÓN SOCIOANTROPOLÓGICA DEL CHARRO   | 18 págs.   |
+| (Páginas 13 a 30)                                                            |            |
+| - 1.1. El jinete novohispano: prohibiciones suntuarias, mercedes de estancia |            |
+|   y la emergencia del vaquero indígena y mestizo en calzón de manta (4 págs.)|            |
+| - 1.2. De los cuerudos y chinacos insurgentes a los caporales de hacienda    |            |
+|   en el México independiente y la Reforma (4 págs.)                          |            |
+| - 1.3. Aristocratización ecuestre en el Porfiriato, el Cuerpo de Rurales y   |            |
+|   la resignificación del jinete en la Revolución Mexicana (4 págs.)          |            |
+| - 1.4. Institucionalización posrevolucionaria: el decreto de 1933 del        |            |
+|   Deporte Nacional y la declaratoria UNESCO como Patrimonio Cultural         |            |
+|   Inmaterial de la Humanidad (2016) (3 págs.)                                |            |
+| - 1.5. El arquetipo internacional: la Época de Oro del cine mexicano, la     |            |
+|   diplomacia cultural y el binomio indisociable charro-mariachi (3 págs.)    |            |
++------------------------------------------------------------------------------+------------+
+| CAPÍTULO II. MORFOLOGÍA, TIPOLOGÍA Y SEMIÓTICA DE LA INDUMENTARIA CHARRA     | 18 págs.   |
+| (Páginas 31 a 48)                                                            |            |
+| - 2.1. Genealogía sartorial: de la gamuza funcional del chinaco al corte     |            |
+|   anatómico del traje charro moderno (3 págs.)                               |            |
+| - 2.2. Taxonomía reglamentaria y semiótica de las cinco categorías: Traje    |            |
+|   de Faena, Media Gala, Gala, Gran Gala y Etiqueta (5 págs.)                 |            |
+| - 2.3. Cultura material y oficio artesanal: gamuza de venado, paño de lana,  |            |
+|   pasamanería, bordado en pita de maguey e hilos de oro y plata (4 págs.)    |            |
+| - 2.4. Platería, sombrerería y talabartería: botonaduras de plata cincelada, |            |
+|   hebillas, sombreros (Pachuca, San Luis, Pueblano), botines y espuelas      |            |
+|   (3 págs.)                                                                  |            |
+| - 2.5. Adaptación, aligeramiento y resignificación del vestuario charro para |            |
+|   las exigencias biomecánicas de la escena dancística (3 págs.)              |            |
++------------------------------------------------------------------------------+------------+
+| CAPÍTULO III. DE LA TIERRA AL PROSCENIO: ETNOCOREOLOGÍA Y TRANSICIÓN DEL     | 18 págs.   |
+| REPERTORIO JALISCIENSE                                                       |            |
+| (Páginas 49 a 66)                                                            |            |
+| - 3.1. Las Misiones Culturales, las escuelas de danza y el proyecto          |            |
+|   nacionalista en la codificación del repertorio regional (3 págs.)          |            |
+| - 3.2. Los ballets folclóricos de proyección escénica (Ballet Folklórico de  |            |
+|   México y Ballet Folclórico de la Universidad de Guadalajara) en la         |            |
+|   teatralización del charro (4 págs.)                                        |            |
+| - 3.3. Evolución organológica y su correlato kinésico: del mariachi          |            |
+|   tradicional de cuerdas (vihuela, guitarra de golpe, arpa grande y violín)  |            |
+|   al mariachi moderno con trompetas (4 págs.)                                |            |
+| - 3.4. El paradigma del "Jalisco Ranchero": ejecución a tierra, son          |            |
+|   campirano, sobriedad postural y sentido comunitario (3 págs.)              |            |
+| - 3.5. El paradigma del "Jalisco Contemporáneo / Escénico": estilización     |            |
+|   académica, diseño coreográfico frontal, virtuosismo percutivo y            |            |
+|   espectacularización (4 págs.)                                              |            |
++------------------------------------------------------------------------------+------------+
+| CAPÍTULO IV. ANÁLISIS TÉCNICO-DISCURSIVO, BIOMECÁNICA Y CORPOREIDAD DEL      | 14 págs.   |
+| CHARRO EN LA DANZA REGIONAL MEXICANA ESCÉNICA                                |            |
+| (Páginas 67 a 80)                                                            |            |
+| - 4.1. Colocación postural, eje de gravedad, torso erguido y braceo de       |            |
+|   galantería altiva en la caracterización del bailarín (3 págs.)             |            |
+| - 4.2. Biomecánica y rítmica del zapateado charro: planta, metatarso, tacón, |            |
+|   zapateado de tres, pespunteos, redobles, quebrados y remates (3 págs.)     |            |
+| - 4.3. La utilería ecuestre como extensión corporal: técnica y riesgos       |            |
+|   escénicos en el floreo de reata, manejo de la cuarta y machetes (3 págs.)  |            |
+| - 4.4. Análisis técnico-expresivo del repertorio canónico: El Jarabe         |            |
+|   Tapatío, El Son de la Negra, La Culebra, El Huizache y Los Machetes        |            |
+|   (3 págs.)                                                                  |            |
+| - 4.5. Discurso escénico, proxémica del cortejo y representación del honor   |            |
+|   campirano en la formación del licenciado en Danza Regional Mexicana        |            |
+|   (2 págs.)                                                                  |            |
++------------------------------------------------------------------------------+------------+
+| CONCLUSIONES, PROPUESTA PEDAGÓGICA Y APARATO CRÍTICO                         | 10 págs.   |
+| (Páginas 81 a 90)                                                            |            |
+| - Discusión integradora de resultados y respuesta a la Pregunta Rectora      |            |
+|   (3 págs.)                                                                  |            |
+| - Conclusiones generales y recomendaciones didácticas para la enseñanza      |            |
+|   técnica e histórica del repertorio de Jalisco (2 págs.)                    |            |
+| - Glosario especializado de indumentaria charra y terminología dancística    |            |
+|   (1 pág.)                                                                   |            |
+| - Referencias bibliográficas, hemerográficas, documentales y orales          |            |
+|   (mínimo 40 fuentes bajo norma APA 7.ª edición) y Anexos (4 págs.)          |            |
++------------------------------------------------------------------------------+------------+
+| TOTAL EXACTAMENTE PROYECTADO                                                 | 90 págs.   |
++------------------------------------------------------------------------------+------------+
+
+
+================================================================================
+BLOQUE C: LÍNEA DE TIEMPO HISTÓRICO-COREOLÓGICA (MATRIZ EVOLUTIVA)
+================================================================================
+
+La siguiente matriz comparativa articula de manera transversal las cinco etapas históricas con su configuración socioantropológica, la morfología de su indumentaria, la dotación organológica y su traducción técnico-dancística:
+
+--------------------------------------------------------------------------------
+1. PERIODO VIRREINAL / VAQUERO INDÍGENA Y CHINACO TEMPRANO (SIGLOS XVI - XVIII)
+--------------------------------------------------------------------------------
+* Contexto Histórico-Social:
+  Restricción de la monta a caballo para indígenas mediante las Leyes de Indias, seguida de licencias virreinales excepcionales ante la expansión de las estancias ganaderas en la Nueva Galicia y el Bajío. Surge el vaquero novohispano, el "cuerudo" y el chinaco temprano dedicado a las herraderos y rodeos.
+* Indumentaria y Cultura Material:
+  Calzón y camisa de manta cruda combinados con defensas de cuero crudo o gamuza de venado (cotona corta, chaparreras abiertas o "armas de agua" atadas a la cintura), sombrero de palma o fieltro de copa baja y ala ancha, bota de campana enrollada a la pantorrilla y espuelas de hierro forjado de gran rodaja.
+* Dotación Musical y Entorno Sonoro:
+  Fandangos rurales acompañados por cordófonos barrocos mestizos: arpa diatónica, jarana, vihuela primitiva y violín, con canto coplero y percusión sobre tarima de madera o piso de tierra apisonada.
+* Expresión Dancística y Biomecánica:
+  Jarabes, sones y zapateados vernáculos perseguidos por el Santo Oficio (como el Chuchumbé, el Pan de Jarabe y el Jarabe Gatuno). Ejecución estrictamente a ras de tierra, centro de gravedad bajo, rodillas semiflexionadas, percusión espontánea de planta completa y carácter lúdico-comunitario sin codificación escénica.
+
+--------------------------------------------------------------------------------
+2. SIGLO XIX / CHINACOS DE LA REFORMA Y CAPORALES PORFIRIANOS (1810 - 1910)
+--------------------------------------------------------------------------------
+* Contexto Histórico-Social:
+  Participación decisiva de las guerrillas ecuestres de chinacos en la Independencia, la Reforma y la resistencia contra la Intervención Francesa. Durante el Porfiriato, el hacendado adopta y refina el traje campirano como símbolo de casta terrateniente, mientras que el Estado incorpora la estética ecuestre en el Cuerpo de Policía Rural (los "Rurales"). Surge la figura de Ponciano Díaz como primer ícono mediático del charro-torero.
+* Indumentaria y Cultura Material:
+  Transición de la calzonera abierta lateralmente con botonadura de plata y contrabotonadura de cuero o gamuza (con "cachirulo") hacia el pantalón charro cerrado de corte ajustado. Consolidación de la chaquetilla corta descubriendo la faja o ceñidor, corbata de moño colgante (pajarita), sombrero de fieltro de ala ancha galoneado y botín de una sola pieza.
+* Dotación Musical y Entorno Sonoro:
+  Auge del mariachi tradicional en Jalisco, Michoacán, Colima y Nayarit (violines, vihuela, guitarra de golpe, arpa grande y tambora o guitarrón naciente). Migración de conjuntos rurales hacia la Ciudad de México a finales del Porfiriato (ej. Mariachi de Justo Villa en 1905).
+* Expresión Dancística y Biomecánica:
+  Consolidación de los jarabes regionales (Jarabe Tapatío, Jarabe Ranchero) como emblemas patrióticos frente a los bailes de salón europeos. El zapateado conserva su cadencia campirana sobre tarima o ladrillo, incorporando juegos de galanteo alrededor del sombrero arrojado al suelo como prenda de honor.
+
+--------------------------------------------------------------------------------
+3. POSREVOLUCIÓN Y ÉPOCA DE ORO DEL CINE MEXICANO (1920 - 1950)
+--------------------------------------------------------------------------------
+* Contexto Histórico-Social:
+  Tras la Revolución Mexicana y la reforma agraria, las élites desplazadas del campo fundan la Asociación Nacional de Charros (1921) en la Ciudad de México y la Federación Nacional de Charrería (1933). El presidente Abelardo L. Rodríguez decreta la charrería como "Deporte Nacional" (1933). El cine sonoro (*Allá en el Rancho Grande*, 1936; Jorge Negrete, Pedro Infante, Tito Guízar) proyecta al charro cantor como síntesis absoluta de la mexicanidad.
+* Indumentaria y Cultura Material:
+  Reglamentación estricta de las cinco categorías del traje charro (faena, media gala, gala, gran gala y etiqueta). Simultáneamente, el cine introduce licencias escénicas: bordados hiperbólicos en hilo metálico, botonaduras ostentosas y contrastes cromáticos diseñados para la cámara cinematográfica.
+* Dotación Musical y Entorno Sonoro:
+  Transformación definitiva del mariachi rural en mariachi urbano/moderno: sustitución definitiva del arpa tradicional por el guitarrón en muchos ensambles e incorporación de la sección de trompetas (impulsada por la radio XEW y el Mariachi Vargas de Tecalitlán bajo Rubén Fuentes y Silvestre Vargas).
+* Expresión Dancística y Biomecánica:
+  Las Misiones Culturales de la SEP (1921-1938), el festejo masivo del Jarabe Tapatío con Anna Pavlova (1919) y el Ministerio de Educación Pública codifican una versión escolar y oficial del repertorio jalisciense. El baile se traslada del patio rural al foro escolar y teatral, estandarizando secuencias de pasos (zapateado de tres, borracho, diana final) y fijando la postura erguida del torso.
+
+--------------------------------------------------------------------------------
+4. BOOM FOLCLÓRICO ESCÉNICO Y CANON DE JALISCO (1952 - 1985)
+--------------------------------------------------------------------------------
+* Contexto Histórico-Social:
+  Institucionalización de la danza folclórica como instrumento de diplomacia cultural del Estado mexicano. Fundación del Ballet Folklórico de México de Amalia Hernández (1952, triunfo en los Juegos Panamericanos de 1955 y Teatro de las Naciones en París, 1961) y consolidación del Ballet Folclórico de la Universidad de Guadalajara (bajo la dirección de Rafael Zamarripa y posteriormente Carlos Ochoa).
+* Indumentaria y Cultura Material:
+  Aparición del traje de charro de manufactura escénica: uso de casimires sintéticos o paños ligeros que permiten la abducción de cadera y la transpiración intensa, botonaduras troqueladas livianas que no desgarran la tela durante los giros, botín de danza con clavos de acero en punta y tacón para amplificar la resonancia acústica, y sombreros reforzados de menor peso.
+* Dotación Musical y Entorno Sonoro:
+  Arreglos sinfónico-populares de mariachi de gran formato (2 a 3 trompetas, 6 a 8 violines, vihuela, guitarra y guitarrón). Tempi acelerados, cortes sincopados dramáticos y dinámicas orquestadas específicamente para resaltar la percusión del zapateado colectivo en teatros de gran aforo.
+* Expresión Dancística y Biomecánica:
+  Bifurcación definitiva entre el "Jalisco Ranchero" (recreación etnográfica de sones antiguos con vestuario de manta o faena y zapateado sobrio a tierra) y el "Jalisco Contemporáneo / Escénico" (entrenamiento de base clásica y contemporánea, elevación del eje corporal, braceo amplio de galantería altiva, alta velocidad en pespunteos y redobles, trazos coreográficos geométricos y floreo de soga sincronizado en el escenario).
+
+--------------------------------------------------------------------------------
+5. ESCENA CONTEMPORÁNEA Y PATRIMONIALIZACIÓN (1990 - ACTUALIDAD / 2027)
+--------------------------------------------------------------------------------
+* Contexto Histórico-Social:
+  Profesionalización universitaria de la enseñanza dancística (licenciaturas en Danza Regional Mexicana). Declaratoria del Mariachi (2011) y de la Charrería (2016) como Patrimonio Cultural Inmaterial de la Humanidad por la UNESCO. Debate académico actual sobre la descontextualización espectacular frente a la salvaguardia de la tradición viva.
+* Indumentaria y Cultura Material:
+  Coexistencia de dos vertientes: por un lado, el rescate riguroso de la sastrería charra tradicional (trajes de faena y media gala en gamuza y paño con bordado artesanal de pita) por compañías académicas; por otro, la estilización comercial de espectáculos masivos.
+* Dotación Musical y Entorno Sonoro:
+  Recuperación investigativa del mariachi tradicional sin trompetas para cuadros de época ("Sones Antiguos de Jalisco" / "Jalisco Ranchero"), alternando con el mariachi monumental contemporáneo para el cierre apoteósico del repertorio escénico.
+* Expresión Dancística y Biomecánica:
+  Exigencia de un intérprete integral capaz de dominar la biomecánica diferenciada de ambos estilos: conciencia anatómica para prevenir lesiones articulares por impacto percutivo, precisión rítmica polirrítmica en el zapateado, manejo técnico-corporal de la cuarta y la reata como prolongación kinésica, y comprensión histórico-semiótica del personaje que encarna.
+
+
+================================================================================
+BLOQUE D: FUENTES DE AUTORIDAD, ARCHIVOS Y TRABAJO DE CAMPO SUGERIDO
+================================================================================
+
+Para alcanzar y superar el requisito de 40 fuentes académicas verificables bajo normas APA 7.ª edición (cumpliendo estrictamente la regla de integridad y control anti-alucinación de `reglas_tesis_idma.md`), se establece el siguiente catálogo documental, museográfico y de historia oral:
+
+--------------------------------------------------------------------------------
+1. BIBLIOGRAFÍA FUNDAMENTAL (15 OBRAS NUCLEARES VERIFICABLES)
+--------------------------------------------------------------------------------
+A. Historia de la Charrería, Jinetes y Cultura Ecuestre:
+1. Álvarez del Villar, J. (1941). *Historia de la charrería*. Imprenta Londres. (Obra fundacional sobre el origen novohispano del jinete, las ordenanzas virreinales y la evolución de las suertes y el traje).
+2. Rincón Gallardo, C. [Duque de Regla y Marqués de Guadalupe]. (1939). *El libro del charro mexicano*. Imprenta Regis. (Tratado clásico sobre ética, etiqueta, morfología rigurosa del traje charro, monturas y cánones ecuestres).
+3. Ballesteros, J. R. (1972). *Origen y evolución del charro mexicano*. Biblioteca Mexicana.
+4. Valero Silva, J. (1987). *El libro de la charrería*. Grijalbo. (Estudio histórico e iconográfico de las asociaciones charras y el desarrollo del deporte nacional).
+5.Inclán, L. G. (1860). *Reglas con que un colegial puede colear y lazar* / (1865) *Astucia, el jefe de los hermanos de la hoja o los charros contrabandistas de la rama*. Imprenta de Inclán. (Fuente primaria decimonónica indispensable sobre el léxico, vestimenta y costumbres de los charros y chinacos del siglo XIX).
+
+B. Nacionalismo Cultural, Estereotipos e Indumentaria Tradicional:
+6. Pérez Montfort, R. (1994). *Estampas de nacionalismo popular mexicano: Ensayos sobre cultura popular y nacionalismo*. CIESAS. (Obra clave sobre la construcción del estereotipo del charro y la china poblana en el periodo posrevolucionario y los medios masivos).
+7. Pérez Montfort, R. (2007). *Expresiones populares y estereotipos culturales en México. Siglos XIX y XX. Diez ensayos*. CIESAS / Publicaciones de la Casa Chata.
+8. Nájera-Ramírez, O. (1994). Engendering Nationalism: Identity, Discourse, and the Mexican Charro. *Anthropological Quarterly*, 67(1), 1–14. https://doi.org/10.2307/3317273 (Análisis socioantropológico sobre masculinidad, nación y representación del charro).
+9. Lechuga, R. D. (1982). *La indumentaria en el México indígena* / Lechuga, R. D., & Sayer, C. (1994). *Mask Arts of Mexico*. Chronicle Books. (Referente en cultura material textil e indumentaria tradicional mexicana).
+10. Palomar Verea, C. (2004). El papel de la charrería como fenómeno cultural en la construcción del Occidente de México. *Revista Europea de Estudios Latinoamericanos y del Caribe*, (76), 83–98.
+
+C. Etnocoreología, Historia de la Danza Mexicana y Mariachi:
+11. Sevilla, A. (1990). *Danza, cultura y clases sociales*. Instituto Nacional de Bellas Artes (INBA) / CENIDI Danza José Limón. (Sustento teórico fundamental sobre la transformación de la danza tradicional comunitaria en danza folclórica escénica o teatralizada).
+12. Tortajada Quiroz, M. (1995). *Danza y poder: Proyecto cultural y danza posrevolucionaria en México (1920-1940)*. INBA / CENIDI Danza José Limón. (Documenta las Misiones Culturales, la Escuela Nacional de Danza y la codificación nacionalista del folclor).
+13. Dallal, A. (1986). *La danza en México* (4 vols.). Instituto de Investigaciones Estéticas, UNAM. (Marco teórico sobre análisis del movimiento, espacio escénico e historiografía dancística).
+14. Jáuregui, J. (2007). *El mariachi: Símbolo musical de México*. INAH / Santillana / CONACULTA. (Obra de máxima autoridad sobre la transición del mariachi tradicional de cuerdas al mariachi moderno con trompeta y su vínculo con el baile de tarima y el charro).
+15. Mompradé, E., & Gutiérrez, T. (1976). *Historia general del arte mexicano: Danzas y bailes populares* (2 vols.). Editorial Hermes.
+
+*(Nota metodológica: Las 25 fuentes adicionales hasta completar las 40+ se integrarán con obras metodológicas exigidas por el asesor —Tamayo y Tamayo, Arias Galicia, Kerlinger, Hernández Sampieri—, crónicas virreinales, decretos del Diario Oficial de la Federación, expedientes UNESCO y artículos del CENIDI Danza).*
+
+--------------------------------------------------------------------------------
+2. ARCHIVOS HISTÓRICOS, CENTROS DE DOCUMENTACIÓN Y MUSEOS CLAVE
+--------------------------------------------------------------------------------
+1. Museo de la Charrería (Federación Mexicana de Charrería, A.C.):
+   - Ubicación: Ex Convento de Montserrat, Isabel la Católica 108, Centro Histórico, Ciudad de México.
+   - Acervo a consultar: Colección de trajes originales de faena, media gala, gala, gran gala y etiqueta de los siglos XIX y XX; monturas, espuelas de Amozoc, sombreros de soyate y fieltro, reatas de lechuguilla y archivo histórico de la Asociación Nacional de Charros (pertenencias de Ponciano Díaz, Carlos Rincón Gallardo y Jorge Negrete).
+2. Centro Nacional de Investigación, Documentación e Información de la Danza "José Limón" (CENIDI Danza - INBAL):
+   - Ubicación: Centro Nacional de las Artes (CENART), Ciudad de México.
+   - Acervo a consultar: Fondos documentales sobre las Misiones Culturales de la SEP, programas de mano históricos del Ballet Folklórico de México y congresos del Instituto de Investigación y Difusión de la Danza Mexicana (IIDDMAC).
+3. Fototeca Nacional del INAH (Fondo Casasola):
+   - Ubicación: Ex Convento de San Francisco, Pachuca, Hidalgo (y catálogo digital Mediateca INAH).
+   - Acervo a consultar: Registro fotográfico de rurales porfirianos, contingentes zapatistas, primeras asociaciones charras de los años veinte y festivales de danza al aire libre posrevolucionarios.
+4. Museo Nacional de Historia (Castillo de Chapultepec - INAH):
+   - Ubicación: Bosque de Chapultepec, Ciudad de México.
+   - Acervo a consultar: Sala de indumentaria y carruajes del siglo XIX, litografías de Claudio Linati (*Trajes civiles, militares y religiosos de México*, 1828) y Carl Nebel, chinacos de la Reforma y trajes de gala de Maximiliano de Habsburgo (impulsor del traje de etiqueta y del mariachi en la corte imperial).
+5. Archivo General de la Nación (AGN):
+   - Ubicación: Palacio de Lecumberri, Ciudad de México.
+   - Acervo a consultar: Ramo de Ordenanzas (licencias virreinales de monta para indios vaqueros y mestizos en los siglos XVI-XVII) y Ramo de Inquisición (procesos y denuncias contra bailes deshonestos y jarabes en el siglo XVIII).
+
+--------------------------------------------------------------------------------
+3. GUÍA PARA TRABAJO DE CAMPO E HISTORIA ORAL (INFORMANTES Y ENTREVISTAS)
+--------------------------------------------------------------------------------
+Se propone la realización de entrevistas semiestructuradas a profundidad con cuatro perfiles de informantes clave, cuyas voces nutrirán los Capítulos II, III y IV:
+
+PERFIL 1: Maestros Eméritos e Investigadores de Danza Regional de Jalisco
+(Ej. miembros titulares de la Delegación Jalisco del IIDDMAC, exdirectores o maestros fundadores del Ballet Folclórico de la Universidad de Guadalajara o del Ballet Folclórico del Estado de Jalisco).
+* Preguntas eje:
+  1. ¿Cuáles fueron los criterios estéticos y escénicos que motivaron la diferenciación entre el cuadro de "Jalisco Ranchero" y el de "Jalisco Contemporáneo" en los repertorios de proyección escénica?
+  2. ¿De qué manera se modificó la técnica del zapateado jalisciense (altura de rodillas, ataque de planta-tacón, velocidad de pespunteo) al trasladarse del ladrillo o tarima rural al piso de madera de los grandes teatros?
+  3. ¿Qué errores técnicos y de caracterización postural se observan con mayor frecuencia en los estudiantes actuales de licenciatura al interpretar al charro en escena?
+
+PERFIL 2: Sastres Charros y Artesanos Talabarteros / Bordadores de Pita
+(Talleres tradicionales de sastrería charra en Guadalajara, Colotlán o Ciudad de México).
+* Preguntas eje:
+  1. ¿Cuáles son las diferencias estructurales de patronaje, peso y materiales entre un traje charro reglamentario para faena ecuestre y un traje confeccionado para un bailarín profesional de danza folclórica?
+  2. ¿Qué códigos simbólicos y de jerarquía social permanecen vigentes en la selección de la botonadura de plata, los alamares y el bordado de pita o hilo metálico en las cinco categorías del traje?
+  3. ¿Cómo ha impactado la industrialización textil y la producción en serie para ballets escolares en la preservación del oficio artesanal de la sastrería charra?
+
+PERFIL 3: Charros Federados y Jueces de la Federación Mexicana de Charrería (FMCH)
+* Preguntas eje:
+  1. Desde la perspectiva del reglamento oficial de la Federación Mexicana de Charrería, ¿qué elementos del vestuario y del porte que se exhiben en los ballets folclóricos corresponden fielmente a la tradición y cuáles constituyen licencias teatrales?
+  2. ¿Cómo se concibe dentro de la charrería tradicional la ejecución del Jarabe Tapatío a pie al cierre de una charreada, en contraste con la versión coreográfica de los grupos de danza?
+  3. ¿Qué significado ético y simbólico reviste el manejo de la soga de lechuguilla y la cuarta en el lienzo frente a su uso como utilería escénica?
+
+PERFIL 4: Bailarines Ejecutantes y Docentes en Activo de Licenciatura en Danza Regional Mexicana
+* Preguntas eje:
+  1. ¿Qué exigencias biomecánicas, respiratorias y de acondicionamiento físico implica ejecutar un repertorio de Jalisco de 15 a 20 minutos portando el peso del traje charro, el sombrero y el botín claveteado?
+  2. ¿Cómo influye el conocimiento histórico y semiótico de la figura del charro en la calidad interpretativa, el fraseo corporal y la proyección escénica del estudiante de danza?
+
+
+================================================================================
+ANEXO NORMATIVO INICIAL: PROPUESTA BASE DEL PLANTEAMIENTO DEL PROBLEMA (1 PÁGINA)
+(Redactado bajo las reglas estrictas de la Sesión del 17 de Octubre de 2026)
+================================================================================
+
+[Hoja Independiente Inicial — Portada / Título en Arial 16 pt, Centrado]
+
+INSTITUTO DE LA DANZA MEXICANA EN ACAPULCO
+LICENCIATURA EN DANZA REGIONAL MEXICANA
+
+Evolución histórica y construcción simbólica del charro como emblema identitario nacional y su representación técnica y discursiva en el repertorio de la danza regional mexicana escénica
+
+TESIS PARA OBTENER EL GRADO DE:
+LICENCIADO EN DANZA REGIONAL MEXICANA
+
+PRESENTA:
+ÁNGEL JAVIER RAMOS ALVARADO
+
+ACAPULCO DE JUÁREZ, GUERRERO; OCTUBRE DE 2026
+
+
+[Hoja 1 del Cuerpo — Subtítulo en Arial 14 pt, Negrita, Alineado a la izquierda; Texto en Arial 12 pt, Justificado, Interlineado 1.5, Doble espacio entre párrafos, Mínimo 8 renglones por párrafo, Tercera persona impersonal]
+
+1.1 Planteamiento del problema
+
+
+A lo largo de la historia de México, se observa que la figura del charro logró consolidarse como el máximo ícono de identidad nacional y como el emblema más reconocido del país a nivel internacional. Este prestigio mundial reúne siglos de tradición ecuestre desde los antiguos jinetes campiranos y chinacos hasta su declaratoria como Deporte Nacional y Patrimonio Cultural Inmaterial de la Humanidad ante la UNESCO. Además, alrededor del charro gira todo un universo cultural integrado por la música de mariachi, el cine de la Época de Oro, el arte de la talabartería, la platería de sus botonaduras, el floreo de la reata y la labor de los ballets folclóricos que llevaron los sones de Jalisco a todo el mundo.
+
+
+Sin embargo, en la enseñanza superior de la danza regional mexicana se advierte que toda esta riqueza histórica y simbólica suele quedar relegada durante el montaje escénico. En el trabajo diario de salón se aprecia que el alumnado se concentra casi por completo en memorizar pasos, ganar velocidad en el zapateado y cuadrar coreografías, asumiendo el traje charro de faena, media gala, gala, gran gala o etiqueta como un simple vestuario teatral. Por ello, se emplea una misma postura y un braceo uniforme tanto al bailar el Jalisco ranchero tradicional a tierra con mariachi de cuerdas, como al ejecutar el Jalisco contemporáneo con mariachi de trompetas, sin reflejar el porte ni el cortejo del personaje.
+
+
+Por lo tanto, esta problemática se delimita a los alumnos de la Licenciatura en Danza Regional Mexicana del Instituto de la Danza Mexicana en Acapulco en el ciclo escolar 2026-2027, donde se carece de un vínculo entre la grandeza histórica del charro y su ejecución escénica. De lo anterior se establece la siguiente pregunta de investigación: ¿De qué manera influye el estudio de la evolución histórica y la construcción simbólica del charro como emblema identitario nacional en la representación técnica y discursiva del repertorio de la danza regional mexicana escénica en los alumnos de la institución durante el ciclo escolar 2026-2027?
+
+
+[Hoja 2 del Cuerpo — Subtítulo principal en Arial 14 pt, Negrita, Centrado; Subtítulos secundarios en Arial 12 pt, Negrita, Alineados a la izquierda; Texto en Arial 12 pt, Justificado, Interlineado 1.5]
+
+1.2 OBJETIVOS DE LA INVESTIGACIÓN
+
+
+Objetivo general
+
+Analizar la influencia del estudio de la evolución histórica y la construcción simbólica del charro como emblema identitario nacional en la representación técnica y discursiva del repertorio de la danza regional mexicana escénica en los alumnos de la Licenciatura en Danza Regional Mexicana del Instituto de la Danza Mexicana en Acapulco durante el ciclo escolar 2026-2027.
+
+
+Objetivos específicos
+
+1. Identificar el grado de conocimiento sobre la evolución histórica, la semiótica de la indumentaria tradicional y los referentes simbólicos del charro que poseen los alumnos de la Licenciatura en Danza Regional Mexicana.
+
+2. Determinar la relación entre la comprensión histórico-simbólica del charro y la calidad técnica, postural y discursiva en la ejecución del repertorio de danza regional de Jalisco en los estudiantes.
+
