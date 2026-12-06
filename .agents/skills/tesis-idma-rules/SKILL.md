@@ -19,23 +19,24 @@ Este manual de instrucciones debe ser ejecutado por cualquier agente o subagente
 - **Espaciado entre párrafos**: `0 pt` antes y después; la separación física se realiza mediante **doble salto de línea manual («dos golpes de enter»)**.
 - **Márgenes**: Superior e Inferior 2.5 cm; Izquierdo y Derecho 3.0 cm.
 
-## 2. Estructura Capitular Decimal del Capítulo I
+## 2. Estructura Capitular Decimal del Capítulo I (Enfoque Etnográfico-Documental)
 
+- **Enfoque metodológico obligatorio**: Investigación de carácter **etnográfico, histórico-cultural y etnocoreológico**. **NO** se realiza estudio de campo dentro de una institución educativa ni se toma una población estudiantil como muestra.
 - **1.1 PLANTEAMIENTO DEL PROBLEMA**
   - Extensión: **Exactamente 1 página**.
   - Párrafos: Mínimo **8 renglones** por párrafo, unidos por conectores textuales de nivel B2.
-  - Cierre: Transición a la **Pregunta de Investigación**: `Pregunta de investigación: ¿De qué manera influye / Cómo influye [Variable 1] en [Variable 2] de [Población] en [Contexto]?` (sin responder a la pregunta en el planteamiento).
+  - Cierre: Transición a la **Pregunta de Investigación**: `De lo anterior se establece la siguiente pregunta de investigación: ¿De qué manera influye [Variable 1] en [Variable 2]?` (sin responder a la pregunta en el planteamiento).
 - **1.2 OBJETIVOS DE LA INVESTIGACIÓN**
   - **Objetivo general**: Verbo en infinitivo (*Analizar, Determinar*), correspondencia unívoca con la Pregunta de Investigación (se cumple con toda la tesis).
   - **Objetivos específicos**: Exactamente **dos (2) objetivos específicos**:
-    - `1.` Desglose y diagnóstico de la **Variable 1** (conocimientos, frecuencia, dimensiones).
-    - `2.` Determinación de la relación e impacto entre la **Variable 1** y la **Variable 2**.
+    - `1.` Desglose histórico, simbólico y semiótico de la **Variable 1**.
+    - `2.` Determinación de la relación entre la **Variable 1** y la **Variable 2** en el repertorio escénico.
 - **1.3 HIPÓTESIS DE INVESTIGACIÓN**
-  - Tipo de estudio: **Investigación descriptiva**.
+  - Tipo de estudio: **Investigación descriptiva de corte etnográfico, histórico-documental y etnocoreológico** (sin muestra escolar ni estudio dentro de una institución).
   - **Hipótesis descriptiva**: Estructura bimembre en un solo párrafo unida obligatoriamente por el conector copulativo **", y"** (primera proposición sobre Variable 1 + *, y* + segunda proposición sobre Variable 2).
   - **Variables**:
-    - `Variable 1: [Nombre de la variable independiente y dimensiones entre paréntesis]`.
-    - `Variable 2: [Nombre de la variable dependiente / impacto]`.
+    - `Variable 1: evolución histórica y construcción simbólica del charro como emblema identitario nacional (origen ecuestre, semiótica de la indumentaria tradicional y arquetipo cultural)`.
+    - `Variable 2: representación técnica y discursiva dentro del repertorio de la danza regional mexicana escénica`.
 
 ## 3. Tono y Persona Gramatical
 

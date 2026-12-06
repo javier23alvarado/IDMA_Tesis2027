@@ -16,12 +16,12 @@ Todos los redactores, agentes y subagentes deben aplicar estas reglas con riguro
 
 ## 1. Datos Institucionales Oficiales del Proyecto
 
-* **Institución Educativa:** Instituto de la Danza Mexicana en Acapulco
+* **Institución que otorga el grado (solo para portada):** Instituto de la Danza Mexicana en Acapulco
 * **Carrera / Programa:** Licenciatura en Danza Regional Mexicana (Generación IDMA 2027)
 * **Grado Académico a Obtener:** Licenciado en Danza Regional Mexicana
 * **Sustentante / Investigador:** Ángel Javier Ramos Alvarado
-* **Periodo de Estudio Delimitado:** Ciclo Escolar 2026-2027
-* **Ubicación Geográfica:** Acapulco de Juárez, Guerrero, México
+* **Fecha en Portada:** Acapulco de Juárez, Guerrero; Julio de 2027
+* **Enfoque Metodológico:** Etnográfico, histórico-cultural y etnocoreológico (**no** realiza estudio institucional ni toma muestra de población estudiantil)
 * **Tema Oficial Registrado:** *Evolución histórica y construcción simbólica del charro como emblema identitario nacional y su representación técnica y discursiva en el repertorio de la danza regional mexicana escénica*
 
 ---
@@ -77,19 +77,20 @@ A partir de la Clase 2, el asesor estableció la estructura decimal formal que e
   * ❌ Primera persona singular (*yo observé*, *mi investigación*, *en mi opinión*).
   * ❌ Primera persona plural (*observamos*, *nuestra tesis*, *hicimos*).
 
-### 4.4. Narrativa del Problema Real y Variables
-* El texto debe exponer una **situación problemática real y observable** en el entorno escolar/académico del bailarín, sin inventar hechos ni adelantar soluciones hipotéticas.
+### 4.4. Enfoque Etnográfico-Documental y Variables
+* **Alcance metodológico:** Esta investigación **NO realiza un estudio de campo dentro de una institución escolar ni toma un segmento de población estudiantil como muestra**. Se desarrolla en un **entorno etnográfico, histórico-cultural y etnocoreológico**, analizando directamente la tradición viva del charro y su representación en el repertorio escénico de la danza regional mexicana.
+* El texto debe exponer una **situación problemática real y observable** en el ámbito cultural y escénico de la danza regional mexicana, sin inventar hechos ni adelantar soluciones hipotéticas.
 * Debe articular armónicamente las dos variables:
-  * **Variable 1 (Independiente / Base):** El conocimiento de la evolución histórica y construcción simbólica del charro (su origen campirano, tipologías de indumentaria, universo del mariachi, cine y patrimonialización).
-  * **Variable 2 (Dependiente / Impacto):** La representación técnica y discursiva del repertorio de la danza regional mexicana escénica (colocación postural, zapateado, diferenciación de estilos ranchero vs. contemporáneo, manejo de utilería y proyección escénica).
+  * **Variable 1 (Independiente / Base):** La evolución histórica y la construcción simbólica del charro como emblema identitario nacional (su origen campirano y ecuestre, tipologías de indumentaria, universo del mariachi, cine de la Época de Oro, oficios artesanales y patrimonialización ante la UNESCO).
+  * **Variable 2 (Dependiente / Impacto):** Su representación técnica y discursiva dentro del repertorio de la danza regional mexicana escénica (semiótica del vestuario en escena, diferenciación entre Jalisco ranchero y Jalisco contemporáneo, postura, zapateado, braceo, utilería y discurso corporal).
 
 ### 4.5. Formulación de la Pregunta de Investigación al Cierre
 * **Ubicación:** Al final del último párrafo de la página del planteamiento.
-* **Fórmula de enlace:** Debe introducirse con la etiqueta clara:
-  > `Pregunta de investigación: ¿[Pregunta formulada]?`
-  *(Nota: En la Clase 2 el asesor mostró la pregunta entre signos de interrogación `¿?`. Si en una revisión particular solicita estilo indirecto, se empleará la fórmula de transición: `De lo anterior se establece la siguiente pregunta de investigación: Cómo influye...` sin signos).*
+* **Fórmula de enlace:** Debe introducirse con la transición clara:
+  > `De lo anterior se establece la siguiente pregunta de investigación: ¿[Pregunta formulada]?`
+  *(Nota: En la Clase 2 el asesor mostró la pregunta entre signos de interrogación `¿?`. Si en una revisión particular solicita estilo indirecto, se empleará la fórmula de transición sin signos).*
 * **Estructura obligatoria:**
-  `¿De qué manera influye / Cómo influye [Variable 1] en [Variable 2] de los estudiantes de [Población] en [Contexto institucional y temporal]?`
+  `¿De qué manera influye [Variable 1] en [Variable 2]?`
 * **Regla de oro:** **La pregunta de investigación no se responde** en el planteamiento. Es la directriz que conducirá toda la indagación de la tesis.
 
 ---
@@ -98,26 +99,22 @@ A partir de la Clase 2, el asesor estableció la estructura decimal formal que e
 
 ### 5.1. Título y Disposición
 * **Título:** `1.2 OBJETIVOS DE LA INVESTIGACIÓN` (Arial 12 o 14 pt, Negrita, Centrado).
-* Puede colocarse centrado verticalmente en su propia página o como sección continua según la paginación del borrador, manteniendo el interlineado 1.5.
+* Puede colocarse en su propia página o como sección continua según la paginación del borrador, manteniendo el interlineado 1.5.
 
 ### 5.2. Objetivo General
 * **Subtítulo:** `Objetivo general` (Arial 12 pt, Negrita, Alineado a la izquierda).
 * **Correspondencia unívoca con la Pregunta de Investigación:** El objetivo general se construye transformando directamente la pregunta en una acción en infinitivo macro.
   * *Verbo inicial en infinitivo:* **Analizar**, **Determinar** o **Evaluar**.
   * *Fórmula de correspondencia:*
-    * Pregunta: *¿De qué manera influye [Variable 1] en [Variable 2]...?*
-    * Objetivo General: *Analizar la influencia de [Variable 1] en [Variable 2] de los estudiantes de la Licenciatura en Danza Regional Mexicana del Instituto de la Danza Mexicana en Acapulco durante el ciclo escolar 2026-2027.*
-* **Alcance:** Es el objetivo rector que se cumple con la totalidad del desarrollo de la tesis.
+    * Pregunta: *¿De qué manera influye [Variable 1] en [Variable 2]?*
+    * Objetivo General: *Analizar la influencia de [Variable 1] en [Variable 2].*
+* **Alcance:** Es el objetivo rector que se cumple con la totalidad del desarrollo de la tesis, manteniendo el enfoque etnográfico, histórico y etnocoreológico (sin mención a muestras escolares ni poblaciones institucionales).
 
 ### 5.3. Objetivos Específicos
 * **Subtítulo:** `Objetivos específicos` (Arial 12 pt, Negrita, Alineado a la izquierda).
 * **Cantidad obligatoria:** Exactamente **dos (2) objetivos específicos** numerados con arábigos (`1.` y `2.`):
-  * **Objetivo específico 1 (Diagnóstico / Desglose de la Variable 1):** Debe identificar, describir o caracterizar las dimensiones, conocimientos, prácticas o rasgos de la **Variable 1**.
-    * *Ejemplo modelo del asesor:* `1. Identificar la frecuencia y los fines con los que...`
-    * *Aplicación en Danza IDMA:* Identificar el grado de conocimiento histórico, semiótico y sartorial del charro que posee el alumnado.
-  * **Objetivo específico 2 (Relación e Impacto con la Variable 2):** Debe determinar, correlacionar o evaluar de qué manera la Variable 1 incide en el desempeño o representación técnica y discursiva de la **Variable 2**.
-    * *Ejemplo modelo del asesor:* `2. Determinar la relación entre el uso de... y el nivel de rendimiento...`
-    * *Aplicación en Danza IDMA:* Determinar la relación entre la comprensión histórico-simbólica del charro y la calidad técnica y discursiva en la ejecución del repertorio jalisciense en escena.
+  * **Objetivo específico 1 (Desglose histórico-etnográfico de la Variable 1):** Identificar el proceso de evolución histórica, la construcción simbólica y la semiótica de la indumentaria tradicional que consolidaron al charro como emblema identitario nacional y referente cultural internacional.
+  * **Objetivo específico 2 (Relación entre Variable 1 y Variable 2):** Determinar la relación entre el sustento histórico-etnográfico del charro y los elementos técnicos, posturales, musicales y discursivos que configuran su representación en el repertorio escénico de la danza regional mexicana.
 * **Regla de articulación:** Los dos objetivos específicos deben tributar directamente al cumplimiento del Objetivo General (relación ascendente de causa-efecto).
 
 ---
@@ -126,27 +123,25 @@ A partir de la Clase 2, el asesor estableció la estructura decimal formal que e
 
 ### 6.1. Título y Enfoque Metodológico
 * **Título:** `1.3 HIPÓTESIS DE INVESTIGACIÓN` (Arial 12 o 14 pt, Negrita, Centrado).
-* **Naturaleza del Estudio:** El asesor puntualiza en la Clase 2 que se trata de una **investigación descriptiva** (fundamentada en la observación empírica directa de un fenómeno formativo y artístico en una muestra determinada de estudiantes).
+* **Naturaleza del Estudio:** Investigación **descriptiva de corte etnográfico, histórico-documental y etnocoreológico** (fundamentada en la observación directa de la tradición viva, fuentes documentales y montajes del repertorio escénico, sin muestra escolar ni estudio dentro de una institución educativa).
 
 ### 6.2. Hipótesis Descriptiva
 * **Subtítulo:** `Hipótesis descriptiva` (Arial 12 pt, Negrita, Alineado a la izquierda).
 * **Estructura bimembre con conector obligatorio ", y":**
   La hipótesis se redacta en un solo párrafo asertivo y conjetural compuesto por dos partes coordinadas:
-  1. **Primera proposición (Variable 1):** Caracteriza el estado actual o la conducta predominante de la población estudiantil respecto a la Variable 1, precisando parámetros observables (ej. *La mayoría de los estudiantes... utiliza/desconoce... con fines de...*).
+  1. **Primera proposición (Variable 1):** Caracteriza el fenómeno histórico, simbólico o vestimentario observado en torno al charro y su traslado a la escena (sin aludir a escuelas ni muestras de alumnos).
   2. **Nexo coordinante:** Separado por coma y la conjunción copulativa **", y"**.
-  3. **Segunda proposición (Variable 2):** Plantea la incidencia o correlación directa de esa situación en la Variable 2 (ej. *este factor se asocia con/se presenta con mayor frecuencia en las deficiencias técnicas y expresivas del repertorio escénico*).
-* **Ejemplo oficial de la Clase 2 (guía del asesor):**
-  > *"La mayoría de los estudiantes de secundaria utiliza el teléfono celular durante las clases con fines de entretenimiento (redes sociales, mensajería y juegos) más de tres veces por sesión, **y** este uso se presenta con mayor frecuencia en los alumnos que registran un rendimiento académico bajo."*
+  3. **Segunda proposición (Variable 2):** Plantea la incidencia o relación directa de ese fenómeno en la representación técnica, postural, musical y discursiva del repertorio de la danza regional mexicana escénica.
+* **Ejemplo estructural de la Clase 2 (referencia del formato bimembre del asesor):**
+  > *"La mayoría de los estudiantes de secundaria utiliza el teléfono celular durante las clases con fines de entretenimiento (redes sociales, mensajería y juegos) más de tres veces por sesión, **y** este uso se presenta con mayor frecuencia en los alumnos que registran un rendimiento académico bajo."* *(Solo referencia de estructura sintáctica; en esta tesis se adapta estrictamente al entorno etnográfico y escénico, sin estudiantes ni aulas).*
 
 ### 6.3. Desglose Formal de Variables
 Al pie de la hipótesis descriptiva (tras un salto de línea), se deben enlistar obligatoriamente las variables bajo el siguiente esquema:
 * **Subtítulo:** `Variables` (Arial 12 pt, Negrita, Alineado a la izquierda).
 * **Variable 1:** Nombre de la variable independiente y, entre paréntesis, sus dimensiones o indicadores clave.
-  * *Ejemplo asesor:* `Variable 1: uso del teléfono celular durante las clases (frecuencia y fines).`
-  * *Tesis IDMA:* `Variable 1: conocimiento de la evolución histórica y construcción simbólica del charro (fundamentos históricos, semiótica del traje y arquetipo cultural).`
-* **Variable 2:** Nombre de la variable dependiente / de impacto en la población.
-  * *Ejemplo asesor:* `Variable 2: rendimiento académico de los estudiantes.`
-  * *Tesis IDMA:* `Variable 2: representación técnica y discursiva del repertorio de la danza regional mexicana escénica.`
+  * *Tesis IDMA:* `Variable 1: evolución histórica y construcción simbólica del charro como emblema identitario nacional (origen ecuestre, semiótica de la indumentaria tradicional y arquetipo cultural).`
+* **Variable 2:** Nombre de la variable dependiente / de representación escénica.
+  * *Tesis IDMA:* `Variable 2: representación técnica y discursiva dentro del repertorio de la danza regional mexicana escénica (postura, zapateado, braceo, utilería y diferenciación entre Jalisco ranchero y contemporáneo).`
 
 ---
 
@@ -161,8 +156,9 @@ Al pie de la hipótesis descriptiva (tras un salto de línea), se deben enlistar
 ## 8. Lista de Cotejo de Entrega Inmediata
 
 Antes de enviar cualquier borrador a revisión con el asesor, auditar el cumplimiento de:
-- [ ] Portada en hoja propia con datos del Instituto de la Danza Mexicana en Acapulco, Licenciatura en Danza Regional Mexicana, sustentante Ángel Javier Ramos Alvarado y ciclo 2026-2027.
-- [ ] Subtítulo `1.1 Planteamiento del problema` (o mayúsculas), ocupando exactamente 1 cuartilla en Arial 12 pt, interlineado 1.5, con párrafos de más de 8 renglones y conectores.
+- [ ] Portada en hoja propia con datos del Instituto de la Danza Mexicana en Acapulco, Licenciatura en Danza Regional Mexicana, sustentante Ángel Javier Ramos Alvarado y fecha `ACAPULCO DE JUÁREZ, GUERRERO; JULIO DE 2027`.
+- [ ] Enfoque 100 % etnográfico, histórico-cultural y etnocoreológico (verificar que NO existan menciones a estudios dentro de escuelas ni muestras de población estudiantil en el cuerpo del trabajo).
+- [ ] Subtítulo `1.1 PLANTEAMIENTO DEL PROBLEMA`, ocupando exactamente 1 cuartilla en Arial 12 pt, interlineado 1.5, con párrafos de más de 8 renglones y conectores.
 - [ ] Pregunta de investigación perfectamente delimitada al pie del planteamiento.
 - [ ] Subtítulo `1.2 OBJETIVOS DE LA INVESTIGACIÓN`, con Objetivo General en infinitivo que responde a la pregunta, y dos (2) Objetivos Específicos que desglosan la Variable 1 y su relación con la Variable 2.
-- [ ] Subtítulo `1.3 HIPÓTESIS DE INVESTIGACIÓN`, con Hipótesis Descriptiva articulada con el conector ", y" y el desglose explícito de `Variable 1:` y `Variable 2:`.
+- [ ] Subtítulo `1.3 HIPÓTESIS DE INVESTIGACIÓN` (cuando se integre), con Hipótesis Descriptiva articulada con el conector ", y" y el desglose explícito de `Variable 1:` y `Variable 2:`.
