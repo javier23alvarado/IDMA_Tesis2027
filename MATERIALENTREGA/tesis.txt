@@ -18,15 +18,21 @@ EXTENSIÓN META:
 APARATO CRÍTICO:
 Mínimo 40 fuentes académicas verificables (libros especializados, artículos indexados, crónicas virreinales, archivos hemerográficos, catálogos museográficos y entrevistas de historia oral) bajo citación APA 7.ª edición.
 
+ENFOQUE METODOLÓGICO:
+Investigación descriptiva de corte etnográfico, histórico-cultural y etnocoreológico (NO realiza estudio de campo dentro de una institución escolar ni toma un segmento de población estudiantil como muestra).
+
 FLUJO OPERATIVO DEL REPOSITORIO Y SINCRONIZACIÓN DE SESIONES:
-1. Directorio de Sesiones (/sesiones/): Recepción semanal de las grabaciones/notas con el asesor de tesis (iniciando con sesion 17OCT2026.mp4). Cada semana se extraerán las observaciones metodológicas para ajustar los borradores.
+1. Directorio de Sesiones (/sesiones/): Recepción semanal de las grabaciones/notas con el asesor metodológico, Mtro. Jaime Parra Arredondo (Sesión 1 del 17OCT2026 y Clase 2 de noviembre 2026: Planteamiento del Problema, Objetivos e Hipótesis).
 2. Directorio de Agentes y Reglas (/.agents/): Cumplimiento estricto del skill `tesis-idma-rules` y de `reglas_tesis_idma.md`:
-   - Tipografía oficial en documento final: Fuente exclusiva Arial (Título general 16 pt centrado en hoja independiente; Subtítulos 14 pt negrita alineados a la izquierda; Cuerpo 12 pt justificado).
-   - Interlineado de 1.5 líneas y doble salto de línea ("dos golpes") entre párrafos.
-   - Construcción de párrafos con extensión mínima obligatoria de 8 renglones y uso sistemático de conectores lógicos discursivos (Asimismo, Por lo tanto, En este sentido, Ahora bien, De acuerdo con lo anterior, Tomando en cuenta, No obstante, En consonancia con).
-   - Redacción exclusivamente en tercera persona impersonal (Se observa, se analiza, se evidencia, se determina, se infiere), quedando prohibido el uso de primera persona singular o plural.
-   - Planteamiento del Problema de exactamente 1 cuartilla, articulando la Variable A (Danza Regional Mexicana / Repertorio escénico jalisciense) y la Variable B (Construcción simbólica, técnica e identitaria del arquetipo charro en la formación y proyección dancística), cerrando con la fórmula de transición y la Pregunta Rectora de Investigación en estilo declarativo indirecto (sin signos de interrogación ¿?).
-3. Archivo Entregable (/MATERIALENTREGA/tesis.txt y TESIS 2026.docx): Consolidación progresiva del manuscrito académico.
+   - Tipografía oficial en documento final: Fuente exclusiva Arial (Portada Título general 16 pt centrado en hoja independiente; Encabezados principales 1.1, 1.2, 1.3 en 14 pt negrita centrados en mayúsculas; Subtítulos secundarios en 12 pt negrita alineados a la izquierda; Cuerpo 12 pt justificado).
+   - Márgenes: Superior e Inferior 2.5 cm; Izquierdo y Derecho 3.0 cm.
+   - Interlineado de 1.5 líneas, espaciado 0 pt antes/después y doble salto de línea manual ("dos golpes") entre párrafos.
+   - Construcción de párrafos con extensión mínima obligatoria de 8 renglones y uso sistemático de conectores lógicos discursivos (A lo largo de, Sin embargo, Además, De igual forma, Asimismo, Por lo tanto, De lo anterior).
+   - Redacción exclusivamente en tercera persona impersonal (Se observa, se analiza, se advierte, se aprecia, se diluye, se delimita, se establece), con prosa profesional natural y libre de patrones de IA.
+   - Planteamiento del Problema (1.1) de exactamente 1 cuartilla, articulando la Variable 1 (Evolución histórica y construcción simbólica del charro como emblema identitario nacional) y la Variable 2 (Representación técnica y discursiva dentro del repertorio de la danza regional mexicana escénica), cerrando con la transición formal y la Pregunta de Investigación entre signos de interrogación (¿?).
+   - Objetivos de la Investigación (1.2): 1 Objetivo General en infinitivo con correspondencia unívoca a la pregunta y exactamente 2 Objetivos Específicos (1. desglose histórico-simbólico de Variable 1; 2. relación entre Variable 1 y Variable 2 en escena).
+   - Hipótesis de Investigación (1.3): Hipótesis descriptiva bimembre unida por ", y" más el desglose explícito de Variable 1 y Variable 2.
+3. Archivos Entregables (/MATERIALENTREGA/TESIS 2027-Angel Javier Ramos Alvarado.docx, TESIS 2027.docx, 02_objetivos_de_investigacion.docx y tesis.txt): Consolidación progresiva del manuscrito académico (Fecha de portada: JULIO DE 2027).
 
 ================================================================================
 BLOQUE A: CRONOGRAMA Y PLAN DE TRABAJO POR FASES A 5 MESES (20 SEMANAS)
@@ -40,16 +46,16 @@ Periodo: Mes 1 — Semanas 1 a 4 (Noviembre 2026)
 Porcentaje de avance acumulado: 15% (Páginas 1 a 14)
 --------------------------------------------------------------------------------
 * Objetivos operativos:
-  1. Redactar y validar el Planteamiento del Problema (exactamente 1 página en Arial 12 pt, interlineado 1.5, párrafos >= 8 renglones, tercera persona impersonal y pregunta rectora sin signos de interrogación).
-  2. Definir la Delimitación espacial, temporal, poblacional y analítica, así como la Justificación, el Objetivo General y los Objetivos Específicos.
-  3. Estructurar el Estado del Arte y el Marco Teórico-Conceptual en torno a tres ejes: nacionalismo cultural e invención de la tradición (Hobsbawm, Anderson, Pérez Montfort), etnocoreología y folclor escénico (Dallal, Sevilla, Nájera- Ramírez) y semiótica de la indumentaria (Barthes, Lechuga).
+  1. Redactar y validar 1.1 Planteamiento del Problema (exactamente 1 página en Arial 12 pt, interlineado 1.5, párrafos >= 8 renglones, tercera persona impersonal, enfoque etnográfico y pregunta de investigación entre signos ¿?).
+  2. Definir 1.2 Objetivos de la Investigación (1 General y 2 Específicos), 1.3 Hipótesis de Investigación (descriptiva bimembre con ", y" y desglose de Variable 1 y Variable 2), Delimitación histórico-etnográfica y Justificación.
+  3. Estructurar el Estado del Arte y el Marco Teórico-Conceptual en torno a tres ejes: nacionalismo cultural e invención de la tradición (Hobsbawm, Anderson, Pérez Montfort), etnocoreología y folclor escénico (Dallal, Sevilla, Nájera-Ramírez) y semiótica de la indumentaria (Barthes, Lechuga).
 * Entregables por semana:
-  - Semana 1: Portada tipográfica (Arial 16 pt), Planteamiento del Problema (1 cuartilla exacta) y Pregunta Rectora validada según la sesión del 17 de octubre de 2026.
-  - Semana 2: Delimitación del problema, Justificación académica-cultural, Hipótesis de trabajo y Matriz de congruencia metodológica (Variables A y B, objetivos y preguntas específicas).
-  - Semana 3: Marco Teórico-Conceptual (conceptos de identidad nacional, patrimonio cultural inmaterial, estilización escénica y habitus corporal).
-  - Semana 4: Diseño metodológico (enfoque mixto/cualitativo-etnocoreológico, técnicas de investigación documental, iconográfica y de campo).
+  - Semana 1: Portada oficial (Arial 16 pt, JULIO DE 2027), 1.1 Planteamiento del Problema (1 cuartilla exacta) y Pregunta de Investigación validada bajo enfoque etnográfico.
+  - Semana 2: 1.2 Objetivos de la Investigación (General y 2 Específicos), 1.3 Hipótesis descriptiva y Matriz de congruencia metodológica (Variables 1 y 2).
+  - Semana 3: Justificación académica-patrimonial y Marco Teórico-Conceptual (identidad nacional, patrimonio cultural inmaterial, estilización escénica y habitus corporal).
+  - Semana 4: Diseño metodológico (enfoque descriptivo etnográfico, histórico-documental y etnocoreológico; técnicas documentales, iconográficas y de historia oral, sin muestra escolar).
 * Materiales de apoyo a producir:
-  - Matriz de Operacionalización de Variables (Variable A: Danza Regional Mexicana Escénica; Variable B: Construcción Simbólica y Técnica del Charro).
+  - Matriz de Operacionalización de Variables (Variable 1: Evolución histórica y construcción simbólica del charro; Variable 2: Representación técnica y discursiva en la danza regional mexicana escénica).
   - Primer lote de 12 fichas bibliográficas y hemerográficas en formato APA 7.ª edición.
   - Bitácora de retroalimentación de las sesiones semanales 1 a 4 en `/sesiones/`.
 
@@ -137,17 +143,18 @@ Distribución exacta de las 90 páginas de contenido formal (sin contabilizar p�
 +------------------------------------------------------------------------------+------------+
 | PROTOCOLO E INTRODUCCIÓN GENERAL                                             | 12 págs.   |
 | (Páginas 1 a 12)                                                             |            |
-| - Página de Título General (Arial 16 pt centrado en hoja exclusiva) (1 pág.) |            |
-| - 1. Planteamiento del problema (Contextualización, evidencia empírica en la |            |
-|   formación dancística, delimitación y Pregunta Rectora declarativa sin      |            |
-|   signos de interrogación) (Exactamente 1 pág.)                              |            |
-| - 2. Justificación académica, pedagógica y patrimonial (2 págs.)             |            |
-| - 3. Objetivos de la investigación (General y Específicos) e Hipótesis /     |            |
-|   Supuesto rector (2 págs.)                                                  |            |
-| - 4. Marco teórico-conceptual y estado de la cuestión (Identidad nacional,   |            |
+| - Página de Título General / Portada (Arial 16 pt centrado, JULIO 2027)(1 pág.)|            |
+| - 1.1 Planteamiento del problema (Enfoque etnográfico, histórico y escénico, |            |
+|   delimitación analítica y Pregunta de Investigación entre signos ¿?)        |            |
+|   (Exactamente 1 pág.)                                                       |            |
+| - 1.2 Objetivos de la investigación (1 General y 2 Específicos) y            |            |
+|   1.3 Hipótesis de investigación (descriptiva bimembre y Variables 1 y 2)    |            |
+|   (2 págs.)                                                                  |            |
+| - 1.4 Justificación cultural, histórica y patrimonial (2 págs.)              |            |
+| - 1.5 Marco teórico-conceptual y estado de la cuestión (Identidad nacional,  |            |
 |   invención de la tradición, etnocoreología y semiótica escénica) (4 págs.)  |            |
-| - 5. Diseño metodológico (Enfoque cualitativo-etnocoreológico, articulación  |            |
-|   de Variables A y B, técnicas documentales y de historia oral) (2 págs.)    |            |
+| - 1.6 Diseño metodológico (Enfoque descriptivo etnográfico y etnocoreológico,|            |
+|   sin muestra escolar; fuentes documentales, iconográficas y orales)(2 págs.)|            |
 +------------------------------------------------------------------------------+------------+
 | CAPÍTULO I. GÉNESIS HISTÓRICA Y CONSTRUCCIÓN SOCIOANTROPOLÓGICA DEL CHARRO   | 18 págs.   |
 | (Páginas 13 a 30)                                                            |            |
@@ -207,8 +214,7 @@ Distribución exacta de las 90 páginas de contenido formal (sin contabilizar p�
 |   Tapatío, El Son de la Negra, La Culebra, El Huizache y Los Machetes        |            |
 |   (3 págs.)                                                                  |            |
 | - 4.5. Discurso escénico, proxémica del cortejo y representación del honor   |            |
-|   campirano en la formación del licenciado en Danza Regional Mexicana        |            |
-|   (2 págs.)                                                                  |            |
+|   campirano en las compañías y montajes de danza regional mexicana (2 págs.) |            |
 +------------------------------------------------------------------------------+------------+
 | CONCLUSIONES, PROPUESTA PEDAGÓGICA Y APARATO CRÍTICO                         | 10 págs.   |
 | (Páginas 81 a 90)                                                            |            |
@@ -353,7 +359,7 @@ PERFIL 1: Maestros Eméritos e Investigadores de Danza Regional de Jalisco
 * Preguntas eje:
   1. ¿Cuáles fueron los criterios estéticos y escénicos que motivaron la diferenciación entre el cuadro de "Jalisco Ranchero" y el de "Jalisco Contemporáneo" en los repertorios de proyección escénica?
   2. ¿De qué manera se modificó la técnica del zapateado jalisciense (altura de rodillas, ataque de planta-tacón, velocidad de pespunteo) al trasladarse del ladrillo o tarima rural al piso de madera de los grandes teatros?
-  3. ¿Qué errores técnicos y de caracterización postural se observan con mayor frecuencia en los estudiantes actuales de licenciatura al interpretar al charro en escena?
+  3. ¿Qué errores técnicos y de caracterización postural se observan con mayor frecuencia en los montajes escénicos actuales al interpretar al charro?
 
 PERFIL 2: Sastres Charros y Artesanos Talabarteros / Bordadores de Pita
 (Talleres tradicionales de sastrería charra en Guadalajara, Colotlán o Ciudad de México).
@@ -368,10 +374,10 @@ PERFIL 3: Charros Federados y Jueces de la Federación Mexicana de Charrería (F
   2. ¿Cómo se concibe dentro de la charrería tradicional la ejecución del Jarabe Tapatío a pie al cierre de una charreada, en contraste con la versión coreográfica de los grupos de danza?
   3. ¿Qué significado ético y simbólico reviste el manejo de la soga de lechuguilla y la cuarta en el lienzo frente a su uso como utilería escénica?
 
-PERFIL 4: Bailarines Ejecutantes y Docentes en Activo de Licenciatura en Danza Regional Mexicana
+PERFIL 4: Bailarines Ejecutantes y Directores Artísticos de Compañías de Danza Folclórica
 * Preguntas eje:
   1. ¿Qué exigencias biomecánicas, respiratorias y de acondicionamiento físico implica ejecutar un repertorio de Jalisco de 15 a 20 minutos portando el peso del traje charro, el sombrero y el botín claveteado?
-  2. ¿Cómo influye el conocimiento histórico y semiótico de la figura del charro en la calidad interpretativa, el fraseo corporal y la proyección escénica del estudiante de danza?
+  2. ¿Cómo influye el conocimiento histórico y semiótico de la figura del charro en la calidad interpretativa, el fraseo corporal y la proyección escénica del ejecutante?
 
 
 ================================================================================
